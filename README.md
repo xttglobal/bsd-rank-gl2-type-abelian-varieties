@@ -1,6 +1,6 @@
 # The Birch and Swinnerton-Dyer rank conjecture for abelian varieties of GL₂-type over the rationals
 
-Julius Chandler · 21 December 2026 · Paper (link to be added) · [TeX source](paper.tex) · [Build and checks](VERIFY.md)
+Julius Chandler · 21 December 2026 · Paper ([doi:10.5281/zenodo.25477760](https://doi.org/10.5281/zenodo.25477760)) · [TeX source](paper.tex) · [Build and checks](VERIFY.md)
 
 Let $f$ be a normalised cuspidal newform of weight two, with Hecke field $K$ and modular abelian variety $A_f$. For every conjugate of $f$, the order of its primitive $L$-function at $s=1$ equals $\operatorname{rank}_{\mathbb Z} A_f(\mathbb Q)/[K:\mathbb Q]$. The statement covers every level and character, including forms with complex multiplication.
 

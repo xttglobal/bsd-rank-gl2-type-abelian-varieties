@@ -16,3 +16,14 @@ keywords:
   - "newforms"
   - "Mordell–Weil rank"
   - "real multiplication"
+preferred-citation:
+  type: unpublished
+  title: "The Birch and Swinnerton-Dyer rank conjecture for abelian varieties of GL₂-type over the rationals"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.25477760"
+  url: "https://doi.org/10.5281/zenodo.25477760"
+  year: 2026
